@@ -1,6 +1,3 @@
-# Get Started with Blnk
-Blnk is a RESTFUL server. It exposes interaction with your Blnk server. The api exposes the following endpoints
-
 # How To Install
 
 ## Option 1: Docker Image
