@@ -1,5 +1,3 @@
-# Accounts in Blnk
-
 Blnk provides robust account management capabilities, enabling the creation and management of external accounts seamlessly. This feature is essential for fintech products that offer account number issuance to their customers.
 
 ## Creating and Managing Accounts
