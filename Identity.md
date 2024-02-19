@@ -1,4 +1,3 @@
-# Identity
 The Identity feature in Blnk provides a robust mechanism to attach a unique identity to each balance, ensuring every financial activity is traceable and structured. Whether it's individual customers or larger organizations, every transaction can be attributed to a specific entity, enhancing transparency and accountability.
 
 ## Linking Identity to Balance in Blnk
